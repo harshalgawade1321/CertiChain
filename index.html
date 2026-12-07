@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CertiChain | Certificate Verification</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CertiChain</h1>
+    <p>Blockchain-Based Certificate Verification</p>
+    <button id="connectBtn">Connect MetaMask</button>
+    <p id="walletStatus">Wallet not connected</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Issue Certificate</h2>
+
+      <input id="studentName" placeholder="Student name">
+      <input id="course" placeholder="Course name">
+      <input id="certificateId" placeholder="Certificate ID">
+
+      <button id="issueBtn">Issue Certificate</button>
+      <p id="issueStatus"></p>
+    </section>
+
+    <section class="card">
+      <h2>Verify Certificate</h2>
+
+      <input id="verifyId" placeholder="Enter certificate ID">
+      <button id="verifyBtn">Verify Certificate</button>
+
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.5/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

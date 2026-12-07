@@ -1,0 +1,70 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+header {
+  text-align: center;
+  padding: 35px 20px;
+  background: #172554;
+  color: white;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 35px 15px;
+}
+
+.card {
+  background: white;
+  width: 350px;
+  max-width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.card button {
+  width: 100%;
+}
+
+#result, #issueStatus {
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
